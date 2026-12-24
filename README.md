@@ -1,6 +1,6 @@
 # An area inequality for two static horizons with matter, near the Schwarzschild-de Sitter and Nariai solutions
 
-**Arhan Canli** (Quantavane). Preprint, version 1.1, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.2, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 ## The question
 For the Schwarzschild-de Sitter solution the areas of the black hole horizon and of the cosmological horizon satisfy A_b + A_c + √(A_b A_c) = 12π/Λ. With matter one would expect
@@ -54,6 +54,7 @@ Apart from the derivation of the equations in Lemma 7, whose content is Kodama's
 
 ## Versions
 - 1.1 (24 December 2026): pointer to [quantavane-horizon-area-law-matter](https://github.com/arhancanli/quantavane-horizon-area-law-matter), where (A) is proved under the dominant energy condition. No result has changed.
+- 1.2 (24 December 2026): credit to G. W. Gibbons ([arXiv:hep-th/9809167](https://arxiv.org/abs/hep-th/9809167), (44)) for the inequality on time symmetric slices, if an inverse mean curvature flow exists; overlooked before.
 - 1.0 (24 December 2026).
 
 ## Status
