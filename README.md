@@ -1,6 +1,6 @@
 # An area inequality for two static horizons with matter, near the Schwarzschild-de Sitter and Nariai solutions
 
-**Arhan Canli** (Quantavane). Preprint, version 1.0, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.1, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 ## The question
 For the Schwarzschild-de Sitter solution the areas of the black hole horizon and of the cosmological horizon satisfy A_b + A_c + √(A_b A_c) = 12π/Λ. With matter one would expect
@@ -32,7 +32,7 @@ No symmetry is assumed, and the energy density may be negative between the horiz
 What is added: the sign from the null energy condition alone, the control of the second order terms by the matter, and the Nariai limit.
 
 ## What is not shown
-- States far from the models: open. We know of no static counterexample.
+- States far from the models, under the conditions of this paper: open. We know of no static counterexample. If the matter obeys the dominant energy condition, which is stronger, (A) holds for all static states on S² × [0,1], near a model or not: this is Theorem 1 of the later paper [quantavane-horizon-area-law-matter](https://github.com/arhancanli/quantavane-horizon-area-law-matter).
 - Very small black holes, uniformly in the mass.
 - Concentrated matter near (a) and (b): shells, strings, small bodies.
 - More than two horizons, rotating states, degenerate horizons, data that are not in equilibrium.
@@ -51,6 +51,10 @@ Python 3.9 or newer with numpy and sympy. Each program ends with one RESULT line
     cd programs && ./run_and_check.sh python3 algebra.py
 
 Apart from the derivation of the equations in Lemma 7, whose content is Kodama's theorem, no proof depends on a program. The paper compiles with any LaTeX: `pdflatex main.tex` twice.
+
+## Versions
+- 1.1 (24 December 2026): pointer to [quantavane-horizon-area-law-matter](https://github.com/arhancanli/quantavane-horizon-area-law-matter), where (A) is proved under the dominant energy condition. No result has changed.
+- 1.0 (24 December 2026).
 
 ## Status
 Not peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant. AI tools were used for assistance in all parts of this work: finding and writing the proof, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content.
