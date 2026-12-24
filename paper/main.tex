@@ -1,0 +1,262 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.2cm,top=1.9cm,bottom=2cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\providecommand{\texorpdfstring}[2]{#1}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}\newtheorem*{remark}{Remark}
+\newcommand{\tr}{\operatorname{tr}}\newcommand{\Hess}{\operatorname{Hess}}\newcommand{\Ric}{\operatorname{Ric}}\newcommand{\Lap}{\Delta}
+\newcommand{\dv}{\operatorname{div}}\newcommand{\eps}{\varepsilon}\newcommand{\gh}{\hat g}\newcommand{\cN}{\mathcal N}\newcommand{\cJ}{\mathcal J}
+\newcommand{\Err}{\mathcal E}\newcommand{\Sg}{\mathcal G}\newcommand{\ns}{{\rm ns}}\newcommand{\Rh}{\widehat{\operatorname{Ric}}}\newcommand{\Lie}{\mathcal L}
+\emergencystretch=1.5em
+\title{\vspace{-1.7cm}An area inequality for two static horizons with matter,\\ near the Schwarzschild--de Sitter and Nariai solutions}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{\vspace{-2mm}Preprint, version 1.0, 24 December 2026\vspace{-4mm}}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For the Schwarzschild--de Sitter solution the areas of the black hole horizon and of the cosmological horizon satisfy $A_b+A_c+\sqrt{A_bA_c}=12\pi/\Lambda$. With matter one would expect at most $12\pi/\Lambda$. For time symmetric initial data this is false. We study static states with matter that obeys the null energy condition; the energy density is asked to be nonnegative only on the larger horizon. We prove the inequality, without any symmetry, for all such states that are close, in $C^8$, to one of the static states with equality that we know: the Schwarzschild--de Sitter solutions of every mass, the Nariai slice, and the products $S^2\times[0,\ell]$ with a suitable lapse. For nonnegative energy density the sign at first order is the first law of Gibbons and Hawking, and in vacuum the statement near Schwarzschild--de Sitter is in substance contained in work of Hintz. What is done here is the sign for the null energy condition alone, the control of the second order terms by the matter, and the Nariai limit, where the first order term does not see all of the matter. The de Sitter C-metric with one string, which lies outside the smooth class, satisfies the strict inequality with an explicit margin. For states far from the models the inequality is open; we know of no static counterexample.
+\end{abstract}
+
+\section{The question and the result}
+\paragraph{The question.} Units are $G=c=\hbar=1$, and $\Lambda>0$. For two horizons of areas $A_b\le A_c$ consider
+\begin{equation}\tag{A}\label{A} A_b+A_c+\sqrt{A_bA_c}\ \le\ \frac{12\pi}\Lambda .\end{equation}
+The Schwarzschild--de Sitter solutions satisfy it with equality. \emph{Maeda, Koike, Narita and Ishibashi} \cite{MKNI} derived it for event horizons, with strong assumptions on the future. \emph{Mittermeier} \cite[Theorem~1.1]{Mi} proved it on one slice in spherical symmetry under the dominant energy condition, with an exact identity. For static spherically symmetric states the null energy condition is enough \cite[Theorem~5]{Ca1}. For time symmetric data without symmetry it is false: see \cite{CLM}, \cite[Proposition~8.2]{Mi}, and \cite{Ca2} for examples without further minimal surfaces between the horizons. In those examples nothing holds the matter in place. Here we ask what is left of \eqref{A} in equilibrium. If $N\ge0$ and $T(n,n)\ge0$ on both horizons (notation below), then $A_b+A_c<12\pi/\Lambda$ for all static states with $\Lambda A_c>4\pi$, near a model or not \cite[Theorem~A]{Ca1}. The term $\sqrt{A_bA_c}$ is the question.
+
+\paragraph{Static states.} Let $M=S^2\times[0,1]$ with boundary spheres $\Sigma_b,\Sigma_c$, let $g$ be a smooth Riemannian metric and $V$ a smooth function on $M$, $V>0$ in the interior, $V=0$ on $\partial M$. We call $(g,V)$ a \emph{static state} if there are constants $\kappa_b,\kappa_c>0$ such that near $\Sigma_i$ the metric
+\[ \gh=V^2d\theta^2+g,\qquad \theta\ \text{of period}\ 2\pi/\kappa_i, \]
+extends smoothly over the set $V=0$, the \emph{axis}. Then $\Sigma_b,\Sigma_c$ are totally geodesic and $|dV|=\kappa_i$ on $\Sigma_i$. The matter tensor $T$ is defined by the Einstein equations for $-V^2dt^2+g$, and $n$ is the unit normal of $M$. Put
+\[ S:=V\Ric-\Hess V+(\Lap V)g=VN,\quad N=8\pi\bigl(T|_M+T(n,n)g\bigr),\qquad \sigma:=R-2\Lambda=16\pi T(n,n). \]
+The null energy condition is $N\ge0$. This definition is narrower than the one of \cite{Ca1}, where only $\Hess V/V$ is asked to be smooth up to the horizons. We need smoothness across the axis, in Lemma~\ref{squares}, in Lemma~\ref{modes} and for the gauge. Every state in the present sense is one in the sense of \cite{Ca1}, so results may be quoted from there. Proposition~\ref{crit} and the case (c) of Theorem~\ref{main} hold in the wider sense too.
+
+The \emph{models} are the static states with $N\ge0$, $T(n,n)\ge0$ on $\Sigma_c$ and equality in \eqref{A} that we know:
+\begin{enumerate}\itemsep0pt
+\item[(a)] the Schwarzschild--de Sitter states $g_m=dr^2/f+r^2g_{S^2}$, $V_m=\sqrt f$, $f=1-\frac{2m}r-\frac{\Lambda r^2}3$, $0<m<\frac1{3\sqrt\Lambda}$;
+\item[(b)] the Nariai slice $g=\Lambda^{-1}(ds^2+g_{S^2})$, $V=\sin s$, $0\le s\le\pi$;
+\item[(c)] the products $g=ds^2+\Lambda^{-1}g_{S^2}$, $0\le s\le\ell$, with $V=V(s)$, $V''+\Lambda V\ge0$ and $V''+\Lambda V\not\equiv0$.
+\end{enumerate}
+They are put on $M$ by means of the distance from $\Sigma_b$, divided by its largest value.
+
+\begin{theorem}\label{main} For every model $(g_0,V_0)$ there is an $\eps>0$ such that the following holds. Let $(g,V)$ be a static state on $M$ with $N\ge0$ in $M$ and $T(n,n)\ge0$ on the larger horizon $\Sigma_c$. Suppose that there are a diffeomorphism $\Phi$ of $M$ and a constant $a>0$ with
+\[ \|\Phi^*g-g_0\|_{C^8(M)}+\|\log(a\,\Phi^*V/V_0)\|_{C^8(M)}<\eps . \]
+Then \eqref{A} holds. If $\Lambda A_c>4\pi$, equality holds only if $(g,V)$ is a Schwarzschild--de Sitter state, up to a diffeomorphism and a constant factor of $V$; if $\Lambda A_c\le4\pi$, only if $A_b=A_c=4\pi/\Lambda$. For {\rm(a)} the number $\eps$ can be chosen independently of $m$ for $m\ge m_0>0$. In the case {\rm(c)} it is enough that $A_b,A_c,\kappa_b,\kappa_c$ and $\int_MV$ are close to the values of the model.
+\end{theorem}
+No symmetry is assumed, and the energy density may be negative inside $M$. The number $8$ is not optimal. Near (a) the proof gives more: with $\Lambda=3$, $V$ scaled so that $a=1$, $A_i=4\pi r_i^2$ and the distance $s_b$ from $\Sigma_b$,
+\begin{equation}\label{quant} 8\pi\,(r_c-r_b)\bigl(1-r_b^2-r_br_c-r_c^2\bigr)\ \ge\ (1-C\eps)\int_MV\sigma\ \ge\ c\Bigl(\int_{\Sigma_c}\sigma+\int_Ms_b^2\,V\,\tr N\Bigr),\quad c,C>0 .\end{equation}
+
+\paragraph{What was known, and what is done here.} The following parts of the picture are not ours.
+\begin{itemize}\itemsep0pt
+\item \emph{First order, nonnegative density.} At a Schwarzschild--de Sitter state $-(\kappa_b\,dA_b+\kappa_c\,dA_c)=8\pi\int_MV\,T(n,n)$ to first order. This is the first law of event horizons of \emph{Gibbons and Hawking} \cite{GH}. By it, \eqref{A} holds to first order as soon as $T(n,n)\ge0$ in $M$.
+\item \emph{Vacuum.} \emph{Hintz} \cite[Theorem~1.1]{Hi} proved that a stationary Einstein--Maxwell solution close to a Reissner--Nordstr\"om--de Sitter solution is a slowly rotating Kerr--Newman--de Sitter solution; on page~4 he notes the same for vacuum. So near (a) a static vacuum state is a Schwarzschild--de Sitter state, and the vacuum case of the theorem is in substance contained in \cite{Hi}.
+\item \emph{Linear perturbations.} That the only regular stationary perturbations of these black holes are changes of mass and rotation is due to \emph{Kodama} \cite[Theorem~1]{Ko}. With fixed surface gravities, in the axially symmetric class, this is \cite[Theorem~4.2]{Mc} of \emph{McCormick}, whose argument for $l=0$ is the one we use; see also \emph{LeFloch and Rozoy} \cite[Proposition~3.4]{LR}. That the round product $S^2\times S^2$ has no infinitesimal Einstein deformations is well known, see \cite{Koi} and \cite[Chapter~12]{Be}; Step~5 of Section~7 contains a proof.
+\item \emph{C-metric.} The areas of the two horizons with a string, also for charged black holes, were computed by \emph{Dias and Lemos} \cite[(80), (84), (88)]{DL2}.
+\item For negative cosmological constant the Penrose inequality for small perturbations of the model was proved by \emph{Ambrozio} \cite{Am1}, by another method.
+\end{itemize}
+What we add is this. (i) Under the null energy condition alone the density has no sign inside $M$, and the first law gives no sign. Conservation of the matter tensor gives one: up to a nonnegative term on $\Sigma_c$, the total $\int V\sigma$ is an integral of $N$ against a positive tensor (Lemmas~\ref{cons} and~\ref{coerc}). (ii) The first order term is only an $L^1$ norm of the matter, with a weight that vanishes at $\Sigma_b$, and it has to dominate squares. It does, because $N\ge0$ is smooth across the axis; the scaling is exactly critical (Lemma~\ref{squares}). (iii) At the Nariai slice the first order term does not see the part of $N$ tangential to the spheres, and the products (c) show that this is not an artefact. There we use leaves with mean curvature proportional to $V$ and an exact identity (Lemma~\ref{F}). (iv) Propositions~\ref{crit} and~\ref{cmetric}.
+
+\begin{proposition}[a sufficient condition]\label{crit} Let $(g,V)$ be a static state with $N\ge0$, $T(n,n)\ge0$ on $\Sigma_c$, $\Lambda A_c>4\pi$, and $q=\sqrt{A_b/A_c}$. If
+\begin{equation}\label{crite} \Lambda\int_MV\ \ge\ \frac{2(1+q+q^2)}{2+q}\,\kappa_cA_c ,\end{equation}
+then \eqref{A} holds. For all Schwarzschild--de Sitter states there is equality in \eqref{crite}.
+\end{proposition}
+The fraction lies between $1$ and $2$. The simpler condition $\Lambda\int_MV\ge2\kappa_cA_c$ is also sufficient, but no Schwarzschild--de Sitter state satisfies it; the states near (c) do. Condition \eqref{crite} is not necessary. In vacuum $\Lambda\int_MV=\kappa_bA_b+\kappa_cA_c$, so \eqref{crite} says $\kappa_b/\kappa_c\ge\frac{1+2q}{q(2+q)}$. In the range $\kappa_b/\kappa_c\le\frac{2+q}{1+2q}$ the vacuum inequality $\sum\kappa_i(\Lambda A_i-4\pi)\le0$ of Ambrozio \cite[Theorem~C]{Am} gives \eqref{A}, by a short computation. Between the two ranges we have nothing to say here; see \cite{BM2,BCM} and \cite[Theorem~4]{Ca1} for vacuum.
+
+\begin{proposition}[a hole held by a string]\label{cmetric} The de Sitter C-metric with one black hole horizon, one outer horizon, and one string of positive tension that runs from one to the other, satisfies \eqref{A} with strict inequality for all values of its parameters.
+\end{proposition}
+This state is \emph{not} a static state in the sense above: its metric is conical along the string, up to both horizons, and $N\ge0$ and $T(n,n)\ge0$ hold only in the sense of measures. Neither Theorem~\ref{main} nor the results of \cite{Ca1} apply to it. It is one exact example outside the smooth class. The margin is formula \eqref{margin}.
+
+\section{Conservation of the matter tensor}
+\eqref{A} and all assumptions are invariant under $(g,V,\Lambda)\to(k^2g,aV,k^{-2}\Lambda)$. In Sections~2 to~5 we take $\Lambda=3$. By the contracted Bianchi identity and $\dv\Hess V=d\Lap V+\Ric(\nabla V,\cdot)$,
+\begin{equation}\label{div} \dv S=\tfrac12V\,dR=\tfrac12V\,d\sigma .\end{equation}
+Moreover $N=\Rh-\Rh(\hat\theta,\hat\theta)g$ on $M$, where $\Rh$ is the Ricci tensor of $\gh$ and $\hat\theta=V^{-1}\partial_\theta$. So $N$ is smooth up to the horizons, and for the unit normal $\nu$ of a horizon $N(\nu,\nu)=0$ there, because the rotation around the axis exchanges $\nu$ and $\hat\theta$.
+
+\begin{lemma}\label{cons} Let $Z$ be a smooth unit field on $M$ that is the inner normal at $\Sigma_b$ and the outer normal at $\Sigma_c$, with all integral curves running from $\Sigma_b$ to $\Sigma_c$. For a smooth function $F$ let $y_F$ be the solution of $\dv(y_FZ)=VF$ with $y_F=0$ on $\Sigma_b$, and $X_F=y_FZ/V$. Then
+\begin{equation}\label{consid} \tfrac12\int_MV\sigma F=\tfrac12\int_{\Sigma_c}\sigma\,y_F+\int_MV\langle N,DX_F\rangle .\end{equation}
+\end{lemma}
+\begin{proof} By \eqref{div}, $\dv(S(X_F))=\frac12VX_F(\sigma)+\langle S,DX_F\rangle$. The flux $y_FN(Z,\nu)$ vanishes on $\Sigma_b$ because $y_F=0$, and on $\Sigma_c$ because $N(\nu,\nu)=0$. And $\int VX_F(\sigma)=\int y_FZ(\sigma)=\int_{\Sigma_c}\sigma y_F-\int V\sigma F$. \end{proof}
+
+Let $s$ and $t$ be the distances from $\Sigma_b$ and $\Sigma_c$, let $\nu$ be the unit normal of the distance spheres near the horizons and of the spheres $s=$ const of the model in between, and let $\tau_N$ be the trace of $N$ on the planes orthogonal to $\nu$. Put
+\[ \cN=\begin{cases}N(\nu,\nu)+s^2\tau_N&\text{near }\Sigma_b,\\ t^{-2}N(\nu,\nu)+\tau_N&\text{near }\Sigma_c,\\ \tr N&\text{in between,}\end{cases}\qquad \cJ=\int_{\Sigma_c}\sigma+\int_MV\cN . \]
+
+\begin{lemma}\label{coerc} Let $(g,V)$ be close to a model {\rm(a)} or {\rm(b)} in the sense of Theorem~\ref{main}, with $V$ scaled so that $a=1$. Let $N\ge0$ in $M$ and $\sigma\ge0$ on $\Sigma_c$. Then $|\int_MV\sigma F|\le C|F|_{C^1}\cJ$ for every $F$. Near {\rm(a)} also $\int_MV\sigma\ge c_0\,\cJ$, with $c_0>0$.
+\end{lemma}
+\begin{proof} Take $Z=\nabla s$ near $\Sigma_b$, $Z=-\nabla t$ near $\Sigma_c$, and $Z$ close to the field $\partial_s$ of the model in between. The horizons are totally geodesic, and $V=\kappa_is(1+O(s^2))$ with constant $\kappa_i$. So $y_F$ and its tangential derivatives are $O(|F|_{C^1}s^2)$ near $\Sigma_b$. Hence $DX_F$ is $O(1)$ on $(\nu,\nu)$, $O(s)$ on mixed and $O(s^2)$ on tangential components there, and $O(t^{-2})$, $O(t^{-1})$, $O(1)$ near $\Sigma_c$, always times $|F|_{C^1}$. Since $N\ge0$,
+\begin{equation}\label{mixed} 2s|N(\nu,e)|\le N(\nu,\nu)+s^2N(e,e),\qquad 2t^{-1}|N(\nu,e)|\le t^{-2}N(\nu,\nu)+N(e,e).\end{equation}
+So $|\langle N,DX_F\rangle|\le C|F|_{C^1}\cN$, and \eqref{consid} gives the first claim.
+
+For the second claim let $F=1$ and first $(g,V)=(g_m,V_m)$. With $r=b$ on $\Sigma_b$, $y=(r^3-b^3)/3r^2$, and the symmetric part of $DX$ is $\partial_s(y/V)\,ds^2+\frac yrg|_T$. With $x=b/r$, and $b^2<\frac13$,
+\[ 3V^2\,\partial_s(y/V)=(1-x)\Bigl[1-\tfrac x2-\tfrac{x^2}2+\tfrac{3x^3}2-\tfrac32b^2x(1+x+x^2)\Bigr]>(1-x)^3(1+x)>0\quad(0<x<1). \]
+At $\Sigma_b$, $y/V=\frac s2+O(s^3)$, so $DX$ is $\frac12$ on $\nu$ and at least $cs^2$ on $T$. At $\Sigma_c$, $y/V=\frac{y_c}{\kappa_ct}(1+O(t^2))$, so it is at least $ct^{-2}$ on $\nu$ and $c$ on $T$. So $\langle N,DX\rangle\ge c\,\cN$. For a state close to $(g_m,V_m)$ these expansions persist with coefficients that are close. The additional mixed terms are at most $C\eps s$ and $C\eps/t$, and \eqref{mixed} absorbs them. \end{proof}
+At the Nariai slice $y$ is a constant multiple of $1-\cos s$, and the spheres are totally geodesic. There $DX$ vanishes on $T$, and the second claim fails.
+
+\paragraph{The first variation.} Let $\mu(r)=\frac12(r-r^3)$ and $D=\mu(r_c)-\mu(r_b)=\frac12(r_c-r_b)(1-r_b^2-r_br_c-r_c^2)$. For $r_b<r_c$, \eqref{A} is $D\ge0$. For a smooth family of static states through $(g_m,V_m)$ at parameter $0$, with a dot for the derivative there,
+\begin{equation}\label{first} 8\pi\dot D=-(\kappa_b\dot A_b+\kappa_c\dot A_c)=\tfrac12\int_MV\dot\sigma=\tfrac12y_c\int_{\Sigma_c}\dot\sigma+\int_M\langle\dot S,DX\rangle .\end{equation}
+The equality of the first three members is the first law; it is derived again in Section~5. The last equality is Lemma~\ref{cons}, and it gives the sign: $\dot D\ge0$ if $\dot S\ge0$ in $M$ and $\dot\sigma\ge0$ on $\Sigma_c$. As an example, for the Reissner--Nordstr\"om--de Sitter states with charge $Q$ one has $D=\frac{Q^2}2(\frac1{r_b}-\frac1{r_c})$, and all terms can be computed.
+
+\section{Squares of the matter}
+\begin{lemma}\label{squares} Let $(g,V)$ be as in Lemma~\ref{coerc}, and suppose that the $C^2$ norm of $N$ and the $C^1$ norm of $\sigma$, on $M$ and on the local four-manifolds with metric $\gh$ around the axes, are at most $\eta\le1$. Then
+\[ \int_MV\bigl(|N|^2+\sigma^2\bigr)\ \le\ C\eta\,\cJ . \]
+\end{lemma}
+\begin{proof} For $\sigma$ use Lemma~\ref{coerc} with $F=\sigma$. For $N$ use $|N|\le\tr N\le C\eta$. Where $\cN$ controls $N$ without a weight that tends to zero, the claim is clear. It remains to bound $\int V\tau^2$ near $\Sigma_b$, where $\tau=\tr N$ and only $\int Vs^2\tau\le C\cJ$ is known.
+
+Consider $\tau$ as a function on the four-manifold with metric $\gh$, where $s$ is the distance to the axis and $V\,dvol_g\,d\theta$ is the volume element $d\omega$. It is smooth there, also on the axis. Since $\tau\ge0$ and $|\tau|_{C^2}\le C\eta$, Taylor's formula in a full ball gives $|d\tau|\le C(\eta\tau)^{1/2}$. Let $a=\tau(p)>0$ and $\rho=c_1(a/\eta)^{1/2}$ with $c_1$ small. Then $\tau\ge a/2$ on the ball $B(p,\rho)$ and $\tau\le Ca$ on $B(p,5\rho)$. The mean of $s^2$ over a ball of radius $\rho$ is at least $c\rho^2$, wherever its centre lies. So
+\[ \int_{B(p,\rho)}s^2\tau\,d\omega\ \ge\ c\,a\rho^2|B(p,\rho)|\ =\ c\,c_1^2\,\frac{a^2}\eta\,|B(p,\rho)|\ \ge\ \frac{c'}\eta\int_{B(p,5\rho)}\tau^2\,d\omega . \]
+By Vitali's lemma there are disjoint balls $B(p_j,\rho_j)$ such that the balls $B(p_j,5\rho_j)$ cover $\{\tau>0\}$. Sum over $j$. \end{proof}
+With a weight $s^{2+\delta}$ the argument would fail. This is one of the places where the definition of a static state is used: for a function on $M$ that is only smooth up to the boundary the balls near the axis are not available.
+
+\section{Static perturbations}
+A \emph{static tensor} is a symmetric tensor $h=h_{\theta\theta}d\theta^2+h_{ij}dx^idx^j$ that does not depend on $\theta$ and is smooth on the local four-manifolds around the axes. There is no part $h_{\theta i}$. The two periods $2\pi/\kappa_i$ differ, but all integrals are integrals over $M$ with the weight $V$. There are no boundary terms, and interior elliptic estimates hold up to the horizons. $L^2$ and $H^2$ refer to this weight. Let $E'$ be the linearisation of $\Ric-3\gh$ at the metric $\gh_m=V_m^2d\theta^2+g_m$.
+
+\begin{lemma}[Kodama \cite{Ko}; compare {\cite[Theorem~4.2]{Mc}}]\label{modes} Let $h$ be a smooth static tensor with $E'(h)=0$ at $\gh_m$, $0<m<3^{-3/2}$. Then $h=\Lie_\xi\gh_m$ with a smooth static field $\xi$, tangent to $M$ and to the horizons.
+\end{lemma}
+\begin{proof} We include a proof for this setting. Expand in spherical harmonics $Y$, $L=l(l+1)$: $h_{\theta\theta}=-fH_0Y$, $h_{rr}=H_2Y/f$, $h_{ra}=j\,\partial_aY$, $h_{ab}=r^2(K\gamma_{ab}Y+G\,D_aD_bY)$, with smooth functions of $r\in[b,c]$; here and below $b<c$ are the zeros of $f$. The equations were derived with exact computer algebra (Section~\ref{programs}, program \texttt{modes.py}).
+
+\emph{$l\ge2$.} Subtract the Lie derivative of $\xi_a=\frac{r^2}2G\,\partial_aY$, $\xi_r=(j-\frac{r^2}2G')Y$; its component $\xi^r=f\xi_r$ vanishes on the horizons. Then $G=j=0$. The trace free angular equation gives $H_2=H_0=:H$, the $(r,a)$ equation $fK'=(fH)'$, and with this the $(\theta,\theta)$ equation is
+\[ (r^2fH')'=\Bigl(L+6r^2+\frac{r^2f'^2}f\Bigr)H . \]
+Multiply by $H$, integrate over $[b+\delta,c-\delta]$ and let $\delta\to0$. The boundary terms $r^2fHH'$ tend to $0$, and all integrands are nonnegative, so $H=0$. Then $K'=0$, and the angular trace gives $(L-2)K=0$.
+
+\emph{$l=1$.} $G$ does not occur. Subtract $\xi_r=jY$, so $j=0$. The remaining fields are $\xi^r=-r^2f\eta'Y$, $\xi_a=r^2\eta\,\partial_aY$; they produce $H_0=r^2f'\eta'$ and $K=-2rf\eta'-2\eta$. The function $f'$ has exactly one zero $r_0=m^{1/3}$ in $(b,c)$, and it is simple. On each side of $r_0$ we can choose $\eta$ such that $H_0=0$. Then the equations give $(r^3-m)^2H_2=0$, so $H_2=0$, and $K$ is constant, which is the field of a constant $\eta$. So on each side of $r_0$ the tensor $h$ is the Lie derivative that belongs to a function $\eta$ with $\eta'=H_0/(r^2f')$ and $\eta=-\frac K2-rf\eta'$. If $H_0(r_0)\ne0$, then $\eta'$ has a simple pole at $r_0$. By the first formula $\eta$ has a logarithm there, by the second a pole. This is a contradiction. So $H_0(r_0)=0$, $\eta$ is smooth on $[b,c]$, and $h=\Lie_\xi\gh_m$.
+
+\emph{$l=0$.} With $\xi^r=\frac{rK}2$ we get $K=0$; $j$ does not occur. Then $(H_0-H_2)'=0$ and $(rfH_2)'=0$. These are the changes $m\to m+\mu$ and $V\to(1+\lambda)V$. As $h$ is smooth across both axes, $\kappa_b$ and $\kappa_c$ do not change. With $q=b/c$ the ratio
+\begin{equation}\label{ratio} \frac{\kappa_b}{\kappa_c}=\frac{1+2q}{q(2+q)}\quad\text{has derivative}\quad-\frac{2(1+q+q^2)}{q^2(2+q)^2}<0 ,\end{equation}
+and $q$ increases strictly with $m$. So $\mu=0$, then $\lambda=0$, and $\xi^r=0$ on the horizons because $H_2=2(\xi^r)'-f'\xi^r/f$ is bounded.
+
+\emph{Odd modes.} $h_{ra}=p(r)S_a$, $h_{ab}=G(r)D_{(a}S_{b)}$ with $\dv S=0$. For $l\ge2$ remove $G$; the $(r,a)$ equation is $(L-2)p=0$. For $l=1$, $S^a$ is a rotation, and $\xi^a=\zeta S^a$ with $r^2\zeta'=p$ does it. \end{proof}
+
+\begin{lemma}\label{est} For $m$ in a compact part of $(0,3^{-3/2})$ and static $h$ with $\dv h=0$: $|h|_{H^2}\le C|E'(h)|_{L^2}$.
+\end{lemma}
+\begin{proof} If $\dv h=0$, then $E'(h)=\frac12D^*Dh-\mathrm{Rm}(h)-\frac12\Hess\tr h$, with trace $-(\Lap+3)\tr h$. Elliptic estimates for $\tr h$ and then for $h$ give $|h|_{H^2}\le C(|E'(h)|_{L^2}+|h|_{L^2})$. If the lemma were false, a normalised sequence would converge to some $h\ne0$ with $E'(h)=0$ and $\dv h=0$. By Lemma~\ref{modes} $h=\Lie_\xi\gh_m$, and $\int|\Lie_\xi\gh_m|^2=2\int\langle h,D\xi\rangle=0$. \end{proof}
+
+\section{Proof of Theorem \ref{main} near Schwarzschild--de Sitter}\label{proofa}
+\paragraph{Coordinates across the axis.} First pass to normal coordinates $(s,x)$ of $g$ at each horizon. This costs at most four derivatives. There $g=ds^2+\gamma(s,x)$ and $V=\kappa_is(1+s^2\varphi(s,x))$, with $\gamma$ and $\varphi$ even in $s$, and with $p_1+ip_2=se^{i\kappa_i\theta}$
+\[ \gh=dp_1^2+dp_2^2+\varphi(2+s^2\varphi)(p_1dp_2-p_2dp_1)^2+\gamma(s,x). \]
+So $\gh$ is close to the metric of the model in $C^4$ of the local four-manifolds, after the scaling of $V$ below, and $N$, $\sigma$ are small in $C^2$ there. Let $\eta$ be a bound for all these small quantities; $\eta\to0$ as $\eps\to0$.
+\paragraph{Comparison state and gauge.} By \eqref{ratio} there are $m_1$ near $m$ and a scaling of $V$ such that $(g,V)$ has the same $\kappa_b,\kappa_c$ as $(g_{m_1},V_{m_1})$. Let $\gh_1$ be the metric of the latter. Then $\gh-\gh_1$ is a smooth static tensor, and small. The derivative of $\xi\mapsto\dv_1(\Phi_\xi^*\gh)$ at $\gh_1$ is $\dv_1\Lie_\xi\gh_1$, on static fields tangent to $M$ and to the horizons. It is elliptic and self-adjoint, its kernel consists of the rotations, and $\dv_1$ of a static tensor is orthogonal to them. By the implicit function theorem there is a diffeomorphism $\Phi$ close to the identity with $\dv_1h=0$ for $h=\Phi^*\gh-\gh_1$, and $h$ is small in $C^{3,\alpha}$. We write $\gh$ for $\Phi^*\gh$, and call the bound again $\eta$.
+\paragraph{Second order terms.} Let $e=\Rh-3\gh$. Then $|e-E'(h)|\le C(|h||D^2h|+|Dh|^2+|h|^2)$, so by Lemma~\ref{est} $|h|_{H^2}\le C|e|_{L^2}+C\eta|h|_{H^2}$. The components of $e$ are linear in the matter: $e(\hat\theta,\hat\theta)=\frac12(\sigma-\tr N)$, $e|_M=N+e(\hat\theta,\hat\theta)g$. With Lemma~\ref{squares}
+\begin{equation}\label{hsq} |h|_{H^2}^2\ \le\ C\int_MV(|N|^2+\sigma^2)\ \le\ C\eta\,\cJ .\end{equation}
+\paragraph{Expansion of $D$.} $D$ vanishes at $\gh_1$, where $\kappa_b=\frac{1-3b^2}{2b}$, $\kappa_c=\frac{3c^2-1}{2c}$ and $dD=-\frac1{8\pi}(\kappa_bdA_b+\kappa_cdA_c)$. The areas are $A_i(g_1)+\frac12\int_{\Sigma_i}\tr_{\Sigma_i}h+O(\int_{\Sigma_i}|h|^2)$, and $\int_{\Sigma_i}|h|^2\le C|h|^2_{H^2}$ by the trace theorem in codimension two. Since $S(g_1,V_1)=0$, integration by parts gives $\int_MV_1\,DR(h)=-\sum_i\kappa_i\int_{\Sigma_i}\tr_{\Sigma_i}h$. And $\sigma=DR(h)$ up to terms of second order. Hence
+\[ \Bigl|16\pi D-\int_MV_1\,\sigma\,dvol_{g_1}\Bigr|\le C|h|_{H^2}^2\le C\eta\,\cJ . \]
+(At first order this is the first law in \eqref{first}.) The integral is $\int_MV\sigma F\,dvol_g$ with $F=1+O(\eta)$ in $C^1$. By Lemma~\ref{coerc} it differs from $\int_MV\sigma$ by at most $C\eta\cJ\le C'\eta\int_MV\sigma$. So
+\[ 16\pi D\ \ge\ (1-C\eta)\int_MV\sigma\ \ge\ c\,\cJ\ \ge\ 0 . \]
+This is \eqref{quant}, and \eqref{A}, since $r_b<r_c$ near (a). If $D=0$, then $\cJ=0$, so $N=0$, and $\sigma=0$ on $\Sigma_c$. By \eqref{div} $\sigma=0$ everywhere, and $h=0$ by \eqref{hsq}. So $(g,V)$ is a Schwarzschild--de Sitter state. The number $\eps$ is locally uniform in $m$. \qed
+
+\section{An identity for leaves with mean curvature proportional to \texorpdfstring{$V$}{V}}
+In this section and the next $\Lambda=1$, and nothing is assumed to be close to a model in Lemma~\ref{F}. Let $M$ be foliated by spheres $F_v$, $0<v<v_*=\int_MV$, where $v$ is the integral of $V$ between $\Sigma_b$ and $F_v$, with $F_v\to\Sigma_b$, $\Sigma_c$ at the ends. Let $\nu$ be the unit normal towards $\Sigma_c$ and $f$ the normal speed in the parameter $v$, so $\int_{F_v}fV=1$. Suppose that the mean curvature is $H=\lambda(v)V$ on $F_v$. Put
+\[ A=|F_v|,\quad G=A^{3/2},\quad B=\int_{F_v}V^2,\quad u=AfV-1,\quad \psi=v/G, \]
+let $K$ be the Gauss curvature of $F_v$ and $\bar K=4\pi/A$ its mean. Then $A'=\int fH=\lambda$ and $\int_{F_v}u=0$. A subscript $b$, $c$ denotes the limit at the horizon. Surfaces with $H=\lambda V$ are the critical points of the area at a fixed integral of $V$; they were studied by \emph{Borghini and Fogagnolo} \cite[Theorem~5.2]{BF}, see also \cite[Lemma~4]{Ca1}.
+
+\begin{lemma}\label{F} With $\Err=\int_0^{v_*}\!\psi\int_{F_v}\bigl[\tfrac{u(K-\bar K)}A+\langle df,dV\rangle\bigr]dv+\int_0^{v_*}\!\psi'\int_{F_v}u\,\bigl(\partial_\nu V+\tfrac\lambda2V^2\bigr)dv$,
+\begin{equation}\label{Fid} \frac{v_*}{G_c}\,\kappa_cA_c=4\pi\int_0^{v_*}vG^{-5/3}dv-\tfrac12\int_0^{v_*}\!\psi\int_{F_v}f\,\tr_{F_v}S\,dv-\tfrac12\int_0^{v_*}\frac B{A^2}\,vG''\,dv+\Err .\end{equation}
+\end{lemma}
+\begin{proof} Let $P(v)=\int_{F_v}(\partial_\nu V-\frac12HV)$. We use $\partial_vH=-\Lap_Ff-(|k|^2+\Ric(\nu,\nu))f$ with the second fundamental form $k$, $\partial_v(\partial_\nu V)=f\Hess V(\nu,\nu)-\langle df,dV\rangle$, $\partial_v\,dA=fH\,dA$, and
+\[ \tr_FS=V(R-\Ric(\nu,\nu))+\Lap_FV+H\partial_\nu V+2\Hess V(\nu,\nu),\qquad R-2\Ric(\nu,\nu)=2K-H^2+|k|^2 . \]
+For every $V$ and every foliation this gives $P'=\int_{F_v}f\bigl[\frac12\tr_FS-VK+\Lap_FV\bigr]$. Moreover $P\to\kappa_bA_b$ at $\Sigma_b$, where $\psi=0$, and $P\to-\kappa_cA_c$ at $\Sigma_c$. So the left side of \eqref{Fid} is $-\int\psi P'-\int\psi'P$. Now $\int fVK=\frac{4\pi}A+\frac1A\int u(K-\bar K)$, $\int f\Lap_FV=-\int\langle df,dV\rangle$ and $\psi/A=vG^{-5/3}$. This is the part with $\psi$. With $H=\lambda V$, $B'=\int f(2V\partial_\nu V+HV^2)$, hence
+\[ \tfrac12A^3\Bigl(\frac B{A^2}\Bigr)'=\tfrac12AB'-\lambda B=P+\int_{F_v}u\bigl(\partial_\nu V+\tfrac\lambda2V^2\bigr) . \]
+And $A^3\psi'=G-vG'$, with derivative $-vG''$. Since $B=0$ at both ends, integration by parts gives the rest. \end{proof}
+For the Schwarzschild--de Sitter spheres $G''=0$, $S=0$ and $\Err=0$.
+
+\section{Proof of Theorem \ref{main} near the Nariai slice}
+$\Lambda=1$, $A_i=4\pi r_i^2$, $\chi=r_c^2$, $q=r_b/r_c\le1$. If $\chi\le1$, then \eqref{A} holds, with equality only if both areas are $4\pi$. So let $\chi>1$. Constants $c,C>0$ do not depend on the state.
+
+\paragraph{Step 1. Coordinates and leaves.} Pass to normal coordinates and scale $V$ as in Section~\ref{proofa}. Let $\gh_1=V_1(s)^2d\theta^2+ds^2+g_{S^2}$ on $S^2\times[0,\pi]$, where $V_1$ is close to $\sin s$, has odd expansions at both ends, and has the $\kappa_b$, $\kappa_c$ of the state. The kernel of $\xi\mapsto\dv_1\Lie_\xi\gh_1$ on static fields tangent to $M$ and the horizons contains the rotations. At the Nariai slice, where $\gh$ is the round $S^2\times S^2$, it consists of them, and so it does for $\gh_1$ close to that. As before we get $\gh=\gh_1+h$ with $\dv_1h=0$ and $|h|_{C^{3,\alpha}}\le\eta$, and $N$, $\sigma$ are bounded by $\eta$ in $C^2$. We use these coordinates $(s,x)$ from now on. Since $h$ is static and smooth across the axes, $g_{ss}$, $g_{ab}$, $(V/\sin s)^2$ are even in $s$ at $s=0$, and $g_{sa}$ is odd; likewise at $s=\pi$.
+
+For $w$ on $S^2$ with mean $0$ consider the graph $s=\rho+\sin(\rho)\,w(x)$. As the horizons are totally geodesic, $H/V$ is a regular function of $(\rho,w,\gh)$ up to $\rho=0$ and $\rho=\pi$. At the Nariai slice and $w=0$ it is $0$, and its derivative in $w$ is $-\Lap_{S^2}w$. By the implicit function theorem, for each $\rho$ there is exactly one small $w=w(\rho)$ such that $H/V$ is constant on the graph. These graphs are leaves as in Lemma~\ref{F}. On each leaf $V/\sin\rho$ is close to a constant, uniformly up to the ends, and $w$ is small in $C^{2,\alpha}$. The normal $\nu$ is tilted against $\partial_s$ by $O(\eta s)$ near $\Sigma_b$ and $O(\eta t)$ near $\Sigma_c$. By \eqref{mixed} the weights in $\cN$ may be taken with either normal.
+
+\paragraph{Step 2. Concavity.} For the least area as a function of $v$, and without closeness, the concavity is \cite[Lemma~5]{Ca1}; here we also need the terms with $N$. The formula for $\partial_vH$ says $Lf=\lambda'V$ with $L=-\Lap_F-(|k|^2+\Ric(\nu,\nu)+\lambda\partial_\nu V)$, and $LV=-(N(\nu,\nu)+|k|^2)V$. The potential in $L$ is $O(\eta)$. Write $f=V/B+p$ with $\int pV=0$. Then $\int pLp\ge0$, because the first eigenvalue of $-\Lap$ on functions of mean zero is close to $2$. Hence $\lambda'=\int\frac VBL\frac VB-\int pLp\le-B^{-2}\int V^2(N(\nu,\nu)+|k|^2)$. With $|k|^2\ge\frac12H^2$ and $\int V^4\ge B^2/A$ this gives
+\[ -G''\ \ge\ \tfrac32A^{1/2}B^{-2}\int_{F_v}V^2N(\nu,\nu)\ \ge\ 0,\qquad \Sg:=-\int_0^{v_*}vG''\,dv\ \ge\ c\int_MVN(\nu,\nu)\bigl(1+t^{-2}\bigr). \]
+At $\Sigma_c$, $\lambda=\mu_1/\kappa_c$, where $-\mu_1$ is the lowest eigenvalue of $-\Lap-\Ric(\nu,\nu)$, and $\mu_1A_c\ge\int_{\Sigma_c}\Ric(\nu,\nu)=A_c-4\pi+\frac12\int_{\Sigma_c}\sigma$. From $G_c-G_b=v_*G'(v_*)+\Sg$ we get, with $W:=v_*/(\kappa_cA_c)$,
+\begin{equation}\label{two} 1-q^3\ \ge\ \tfrac32\bigl(1-\tfrac1\chi\bigr)W+c\int_{\Sigma_c}\sigma+\frac{\Sg}{G_c}.\end{equation}
+(Without the last two terms this is \cite[(S1)]{Ca1}.) In particular $q<1$.
+
+\paragraph{Step 3. A lower bound for $W$.} As $G$ is concave, $G(v)\ge G_b+(G_c-G_b)v/v_*$. So the first term on the right of \eqref{Fid} is at most its value for the linear function, $3v_*^2(1+\frac q2)(4\pi)^{-3/2}r_c^{-5}(1+q+q^2)^{-2}$. In the second term $\psi\ge cs^2$ near $\Sigma_b$ and $fV\ge c$. Put
+\[ y=\tfrac\chi3(1+q+q^2),\qquad \phi(q)=\frac{2(1+q+q^2)}{2+q},\qquad \mathcal T=\int_MVs_b^2\,\tr_FN . \]
+Then \eqref{Fid} gives
+\begin{equation}\label{three} W\ \ge\ y\,\phi(q)+c\,\mathcal T-C\,\Sg-C|\Err| .\end{equation}
+
+\paragraph{Step 4. $\Err$ is quadratic in the part without symmetry.} Let $h^{\ns}$ be $h$ minus its mean over $SO(3)$. We show
+\begin{equation}\label{errb} |\Err|\le C\,|h^{\ns}|^2_{H^2}.\end{equation}
+Write $\gh=g_{\rm s}+\ell$ with $\ell=h^{\ns}$ and $g_{\rm s}$ spherically symmetric. All norms are $L^2$ with the weight $V$, that is $L^2$ of the four-manifold. The maps $(\rho,x)\mapsto(\rho+\sin(\rho)w,x)$ have Jacobians close to $1$.
+
+(i) \emph{The function $w$.} For $\ell=0$ the solution is $w=0$. So
+\[ -\Lap_{S^2}w=\mathrm{const}+Q(\ell)+O(\eta)(w,Dw,D^2w), \]
+where $Q(\ell)$ is linear, with bounded coefficients, in $\ell_{ss}$, $\ell_{ab}$, $\ell(\hat\theta,\hat\theta)$, $s^{-1}\partial_s\ell_{ab}$ and $s^{-1}D_a\ell_{sb}$ near $s=0$, and similarly near $s=\pi$. The quotients are bounded by $|D^2\ell|$ and lower order terms: $s^{-1}\partial_s\ell_{ab}$ is the main part of $(D^2\ell)(\hat\theta,\hat\theta;e_a,e_b)$, and $s^{-1}\ell_{sb}$ that of $(D\ell)(\hat\theta;\hat\theta,e_b)$. So $\int V|w|^2_{H^2(S^2)}d\rho\le C|\ell|^2_{H^2}$.
+
+(ii) \emph{Its derivative.} Apply $\sin(\rho)\partial_\rho$ to the equation. Since $s\,\partial_s(s^{-1}\partial_s\ell_{ab})=\partial_s^2\ell_{ab}-s^{-1}\partial_s\ell_{ab}$, and similarly for the other quotient, again only components of $D^2\ell$ and lower order terms occur, with coefficients that contain up to three derivatives of $g_{\rm s}$, and $D^2w$, which is small in $C^0$. So $\sin(\rho)\partial_\rho w$ satisfies the same bound as $w$.
+
+(iii) \emph{The factors.} With a factor $\beta$ that depends on $\rho$ only, and up to products, which are smaller by a factor $\eta$,
+\[ fV=\beta(\rho)\bigl(1+2\cos(\rho)w+\sin(\rho)\partial_\rho w+\tfrac12\ell_{ss}+\tfrac12\ell(\hat\theta,\hat\theta)\bigr),\qquad d\log V|_F=\cos(\rho)\,dw+\tfrac12d\,\ell(\hat\theta,\hat\theta). \]
+So $u$, its derivative along the leaf, and $d\log V|_F$ are bounded in $L^2$ by $C|\ell|_{H^2}$, and
+\[ \langle df,dV\rangle=\tfrac1A\langle du,d\log V\rangle-\tfrac{1+u}A\,|d\log V|^2 \]
+is a sum of products of two such factors. By the Gauss equation $K-\bar K$ contains two derivatives of $\ell$, and $w$, $Dw$, $D^2w$. The difference of $\partial_\nu V+\frac\lambda2V^2$ and its mean over the leaf contains $w$ and one derivative of $\ell$, and since $\int u=0$ only this difference enters.
+
+(iv) \emph{The measure.} $dv$ is $V\,d\rho$ up to bounded factors, and $\psi$, $\psi'$ are bounded. Every term of $\Err$ is a product of two factors of (iii). The Cauchy--Schwarz inequality gives \eqref{errb}.
+
+\paragraph{Step 5. The linear estimate.} Let $E'_1$ be the linearisation of $\Ric-\gh$ at $\gh_1$. We claim
+\begin{equation}\label{nsest} |\ell|_{H^2}\le C|E_1'(\ell)|_{L^2}\qquad\text{if }\ell=\ell^{\ns},\ \dv_1\ell=0 .\end{equation}
+As in Lemma~\ref{est} it is enough that at the Nariai slice $E'(\ell)=0$ and $\dv\ell=0$ imply $\ell=0$. There both periods are $2\pi$, so $\ell$ is a smooth tensor on the round $S^2\times S^2=(S_1,g_1)\times(S_2,g_2)$. This is the well known rigidity; the proof is short. The trace gives $\Lap\tr\ell=-\tr\ell$, and $1$ is not an eigenvalue $i(i+1)+j(j+1)$, so $\tr\ell=0$ and $D^*D\ell=2\,\mathrm{Rm}(\ell)$. On a trace free tensor of one factor $\mathrm{Rm}=-1$, so this part vanishes. On the mixed part $\mathrm{Rm}=0$, so this part is parallel, and there are no parallel ones. There remains $\ell=\omega(g_1-g_2)$ with $-\Lap\omega=2\omega$, and $\dv\ell=0$ gives $d\omega=0$, so $\omega=0$.
+
+Now $\Ric(\gh_1)-\gh_1$ is spherically symmetric, $E_1'$ commutes with rotations, and the part without symmetry of the terms of second order is at most $C\eta(|D^2\ell|+|D\ell|+|\ell|)$. So \eqref{nsest} gives $|\ell|_{H^2}\le C|\Rh-\gh|_{L^2}$. With \eqref{errb}, Lemma~\ref{squares} and $\cJ\le C(\Sg+\mathcal T+\int_{\Sigma_c}\sigma)$,
+\begin{equation}\label{four} |\Err|\le C\int_MV(|N|^2+\sigma^2)\le C\eta\Bigl(\Sg+\mathcal T+\int_{\Sigma_c}\sigma\Bigr).\end{equation}
+Here the positivity of $DX$ is not used; $\Sg$ comes from the concavity, and $\mathcal T$ from the identity.
+
+\paragraph{Step 6. End.} Suppose that \eqref{A} fails or holds with equality. Then $y\ge1$. Since $\frac32\bigl(1-\frac{1+q+q^2}3\bigr)\phi(q)=1-q^3$ and $\chi\ge\frac3{1+q+q^2}$, we have $\frac32(1-\frac1\chi)\phi(q)\ge1-q^3$. Put $\delta=1-\frac1\chi>0$, which is small. By \eqref{two}, \eqref{three}, \eqref{four}
+\[ 0\ \ge\ \tfrac32\delta\bigl(W-\phi(q)\bigr)+c\int_{\Sigma_c}\sigma+c\,\Sg\ \ge\ \tfrac32\delta\Bigl[c\mathcal T-C\Sg-C\eta\bigl(\Sg+\mathcal T+\textstyle\int_{\Sigma_c}\sigma\bigr)\Bigr]+c\Bigl(\int_{\Sigma_c}\sigma+\Sg\Bigr). \]
+For small $\delta$ and $\eta$ the right side is at least $c'(\delta\mathcal T+\Sg+\int_{\Sigma_c}\sigma)\ge0$. So $\mathcal T=\Sg=\int_{\Sigma_c}\sigma=0$, hence $N=0$, and $\sigma=0$ by \eqref{div}. Then $\Rh=\gh$, so $\ell=0$: the state is vacuum and spherically symmetric, and by Birkhoff's theorem a Schwarzschild--de Sitter state, since the Nariai solution has $\chi=1$. These have $y=1$. So \eqref{A} never fails, with equality as claimed. \qed
+
+\paragraph{Uniformity for $m\ge m_0$.} In the coordinate (distance from $\Sigma_b$)/(length), and with $V$ rescaled, $(g_m,V_m)$ converges smoothly to the Nariai slice for $m\to\frac1{3\sqrt\Lambda}$. So the neighbourhood of (b) contains neighbourhoods of fixed size of all $(g_m,V_m)$ with $m\ge m_1$, for some $m_1<\frac1{3\sqrt\Lambda}$. On $[m_0,m_1]$ the $\eps$ of Section~\ref{proofa} is locally uniform.
+
+\section{The sufficient condition, and the products}
+\emph{Proof of Proposition \ref{crit}.} Let $\chi=\Lambda A_c/4\pi>1$ and $W=\Lambda\int_MV/(\kappa_cA_c)$. By \cite[Theorem~2, (S1)]{Ca1}, where $T(n,n)\ge0$ is used on $\Sigma_c$ only, $1-q^3\ge\frac32(1-\frac1\chi)W$. If $W\ge\phi(q)$, then $1-\frac1\chi\le\frac{(1-q^3)(2+q)}{3(1+q+q^2)}=1-\frac{1+q+q^2}3$. This is $\chi(1+q+q^2)\le3$, that is \eqref{A}. For Schwarzschild--de Sitter with $\Lambda=3$ one has $\int_MV=\frac{4\pi}3(c^3-b^3)$, $\kappa_c=\frac{3c^2-1}{2c}$ and $c^2(1+q+q^2)=1$, which gives equality in \eqref{crite}. \qed
+
+\emph{Proof of Theorem \ref{main}{\rm(c)}.} Let $\Lambda=1$. If $A_c\le4\pi$ there is nothing to prove. In the model let $t$ be the distance to one of the horizons and $\kappa$ its surface gravity. Testing $V''+V\ge0$ with $\sin(\pi t/\ell)$ gives $(1-\pi^2/\ell^2)\int V\sin(\pi t/\ell)\ge0$, so $\ell\ge\pi$, and $\ell=\pi$ only if $V''+V=0$, which is excluded. Test with $\varphi=\frac12(1+\cos t)$ for $t\le\pi$ and $\varphi=0$ for $t\ge\pi$. It is $C^1$, and $\varphi''+\varphi=\frac12$ for $t<\pi$. So $0\le\int(V''+V)\varphi=-\kappa+\frac12\int_0^\pi V\,dt$, and $\int_0^\ell V\,dt>2\kappa$ because $\ell>\pi$. So $\int_MV>2\kappa A$ at both horizons, and this remains true for all states for which the five numbers are close to those of the model. Since $\phi\le2$, Proposition~\ref{crit} applies, and if $A_c>4\pi$ the inequality is strict. \qed
+
+\section{The C-metric with a string}
+\emph{Proof of Proposition \ref{cmetric}.} The metric is
+\[ ds^2=\frac1{\alpha^2(x+z)^2}\Bigl[-F\,dT^2+\frac{dz^2}F+\frac{dx^2}G+G\,d\varphi^2\Bigr],\qquad G=1-x^2-2\mu x^3,\quad F=z^2-1-l-2\mu z^3, \]
+with $\alpha>0$, $l=\Lambda/3\alpha^2$, $0<\mu<3^{-3/2}$, $1+l<\frac1{27\mu^2}$. Let $x_0<x_1<0<x_2$ be the zeros of $G$ and $z_c<z_b$ the two positive zeros of $F$. The static region is $x_1\le x\le x_2$, $z_c\le z\le z_b$, and $z_b$, $z_c$ are the black hole and the outer horizon. Since $|G'(x_i)|=2\mu|x_i-x_0|(x_2-x_1)$, we have $|G'(x_1)|<|G'(x_2)|$. If $\varphi$ has the period $\Delta\varphi=4\pi/|G'(x_2)|$, then the axis $x=x_2$ is regular, and at $x=x_1$ there is a string of positive tension from one horizon to the other. (With strings on both axes the period and all areas are smaller by the same factor.)
+
+The areas are $A_h=\frac{\Delta\varphi}{\alpha^2}\frac{x_2-x_1}{(z_h+x_1)(z_h+x_2)}$ for $h=b,c$; compare \cite[(80), (84), (88)]{DL2}. From $F(z)=-G(-z)-l$ we get $2\mu(z_h+x_0)(z_h+x_1)(z_h+x_2)=-l$. With $X=-x_0$ this gives
+\[ \frac{\Lambda A_h}{4\pi}=\frac{3(X-z_h)}{X+x_2}. \]
+Rescale $x$ and $z$ by $2\mu$, and let $Z=-x_1$. Then $X,Z,-x_2$ are the zeros of $z^3-z^2+4\mu^2$, and $z_b,z_c$ and $-w$ those of $z^3-z^2+4\mu^2(1+l)$. So $X>z_b>z_c>Z>0$, $x_2=X+Z-1>0$, $w=z_b+z_c-1>0$, $z_bz_c=w(1+w)$ and $X^2+XZ+Z^2=X+Z$. Now \eqref{A} is equivalent to $\sqrt{(X-z_b)(X-z_c)}\le w+Z$, and
+\[ (w+Z)^2-(X-z_b)(X-z_c)=w(X+2Z-1)-(X^2-X-Z^2)=(w+Z)(X+2Z-1)>0, \]
+because $X^2-X-Z^2=-Z(X+2Z-1)$ and $X+2Z-1=x_2+Z>0$. The margin is
+\begin{equation}\label{margin} 1-\frac\Lambda{12\pi}\bigl(A_b+A_c+\sqrt{A_bA_c}\bigr)=\frac{(w+Z)-\sqrt{(w+Z)^2-(w+Z)(X+2Z-1)}}{X+x_2}>0 .\qquad\qed \end{equation}
+
+\section{What is not shown}
+\begin{itemize}\itemsep0pt
+\item \emph{States far from the models.} There \eqref{A} is open, in vacuum (outside the cases of \cite{BM2,BCM}, \cite[Theorem~4]{Ca1} and, with axial symmetry, the uniqueness theorem of Tian \cite{Ti}) and with matter. We know of no static counterexample. The identity \eqref{Fid} holds for every state that has a foliation as in Section~6, but $\Err$ has no sign.
+\item \emph{Very small black holes, uniformly.} The number $\eps$ tends to $0$ in our proof when $m\to0$. At first order in the mass, near empty de Sitter space, there is \cite[Proposition~6]{Ca1}.
+\item \emph{Concentrated matter.} Shells, strings and small compact bodies are not close to the models (a), (b) in the sense of Theorem~\ref{main}. Proposition~\ref{cmetric} is one example only, and we have not shown that it is a limit of smooth states with $N\ge0$. Near (c) only five numbers have to be close, so concentrated but smooth matter is allowed there.
+\item \emph{More horizons.} McCormick \cite{Mc} and LeFloch and Rozoy \cite{LR} construct static vacuum states with additional small black holes; away from these they are close to simple states with one or two horizons. They are not of the type $S^2\times[0,1]$ and are not covered.
+\item The theorem says nothing about rotating states, about degenerate horizons, or about data that are not in equilibrium.
+\end{itemize}
+
+\section{Search for earlier work, and programs}\label{programs}
+On 24 December 2026 we looked at the lists of citing papers on INSPIRE for seventeen works on static black holes with a positive cosmological constant and on the C-metric, at DataCite by words of the title, at arXiv and at the web. We did not find Theorem~\ref{main} with matter, Proposition~\ref{crit}, Lemma~\ref{F} or the inequality of Proposition~\ref{cmetric}. zbMATH, MathSciNet, Semantic Scholar and HAL were not searched. In the evening of the same day we looked at titles and abstracts in DataCite since June 2026 (and with it Zenodo and arXiv) for static triples, substatic manifolds, horizons with a positive cosmological constant and the Schwarzschild--de Sitter solution, and at GitHub (repositories, issues and pull requests since July 2026). We did not find these statements there. DataCite was not searched for the Nariai solution by name. The search is incomplete, and we are grateful for references.
+
+The repository \url{https://github.com/arhancanli/quantavane-static-horizon-area-law} contains five programs with controls that must fail. \texttt{algebra.py} (exact): the algebra of Lemma~\ref{coerc}, \eqref{ratio}, Proposition~\ref{crit}, the C-metric and its margin, and \eqref{first} for Reissner--Nordstr\"om--de Sitter. \texttt{identities.py} (exact, at random rational points): \eqref{div} and the evolution formulas behind Lemma~\ref{F}. \texttt{lemma\_f.py} (floating point): \eqref{Fid} in differentiated form on a foliation without spherical symmetry. \texttt{modes.py} (exact): derivation of the equations in Lemma~\ref{modes}. \texttt{static\_modes.py} (exact, at one point, $l=2,3$): the same equations by another route, from $S=0$ and $R=6$ in three dimensions. Apart from the derivation of the equations in Lemma~\ref{modes}, whose content is Kodama's theorem, no proof depends on a program.
+
+\section*{Statement on the use of artificial intelligence, and status}
+AI tools were used for assistance in all parts of this work: finding and writing the proof, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. The paper has not been peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
+\bibitem{Am1} L.~Ambrozio, On perturbations of the Schwarzschild anti-de Sitter spaces of positive mass, Commun.\ Math.\ Phys.\ 337 (2015) 767--783, arXiv:1402.4317.
+\bibitem{Am} L.~Ambrozio, On static three-manifolds with positive scalar curvature, J.\ Differential Geom.\ 107 (2017) 1--45, arXiv:1503.03803.
+\bibitem{Be} A.~L.~Besse, Einstein Manifolds, Springer, 1987.
+\bibitem{BCM} S.~Borghini, P.~T.~Chru\'sciel, L.~Mazzieri, On the uniqueness of Schwarzschild--de Sitter spacetime, Arch.\ Ration.\ Mech.\ Anal.\ 247 (2023) 22, arXiv:1909.05941.
+\bibitem{BF} S.~Borghini, M.~Fogagnolo, Comparison geometry for substatic manifolds and a weighted isoperimetric inequality, arXiv:2307.14618.
+\bibitem{BM2} S.~Borghini, L.~Mazzieri, On the mass of static metrics with positive cosmological constant: II, Commun.\ Math.\ Phys.\ 377 (2020) 2079--2158, arXiv:1711.07024.
+\bibitem{Ca1} A.~Canli, Area bounds for horizons in static and rotating spacetimes with a positive cosmological constant, preprint, version 3.1, 24 December 2026, \url{https://github.com/arhancanli/quantavane-horizon-area-bound}.
+\bibitem{Ca2} A.~Canli, The area inequality for two horizons with a positive cosmological constant fails also without further minimal surfaces, preprint, 24 December 2026, \url{https://github.com/arhancanli/quantavane-horizon-area-counterexample}.
+\bibitem{CLM} C.~T.~Cruz, L.~L.~de Lima, J.~F.~Montenegro, Deforming the scalar curvature of the de Sitter--Schwarzschild space, J.\ Geom.\ Anal.\ 28 (2018) 473--491, arXiv:1411.1600.
+\bibitem{DL2} O.~J.~C.~Dias, J.~P.~S.~Lemos, Pair creation of de Sitter black holes on a cosmic string background, Phys.\ Rev.\ D 69 (2004) 084006, arXiv:hep-th/0310068.
+\bibitem{GH} G.~W.~Gibbons, S.~W.~Hawking, Cosmological event horizons, thermodynamics, and particle creation, Phys.\ Rev.\ D 15 (1977) 2738--2751.
+\bibitem{Hi} P.~Hintz, Uniqueness of Kerr--Newman--de Sitter black holes with small angular momenta, Ann.\ Henri Poincar\'e 19 (2018) 607--617, arXiv:1702.05239.
+\bibitem{Ko} H.~Kodama, Perturbative uniqueness of black holes near the static limit in all dimensions, Prog.\ Theor.\ Phys.\ 112 (2004) 249--274, arXiv:hep-th/0403239.
+\bibitem{Koi} N.~Koiso, Rigidity and stability of Einstein metrics --- the case of compact symmetric spaces, Osaka J.\ Math.\ 17 (1980) 51--73.
+\bibitem{LR} P.~G.~LeFloch, L.~Rozoy, Schwarzschild--de Sitter space is not rigid, arXiv:2611.31019.
+\bibitem{MKNI} K.~Maeda, T.~Koike, M.~Narita, A.~Ishibashi, Upper bound for entropy in asymptotically de Sitter space-time, Phys.\ Rev.\ D 57 (1998) 3503--3508, arXiv:gr-qc/9712029.
+\bibitem{Mc} S.~McCormick, Static systems with many black holes and positive cosmological constant, arXiv:2612.13691.
+\bibitem{Mi} R.~A.~Mittermeier, Matter between the horizons: an exact area identity for black holes in de Sitter space, Zenodo, 8 December 2026, \url{https://doi.org/10.5281/zenodo.24971805}.
+\bibitem{Ti} B.~Tian, Uniqueness of axisymmetric static triples on $\mathbb S^2\times I$, arXiv:2612.29932 (18 December 2026).
+\end{thebibliography}
+\end{document}
